@@ -27,11 +27,11 @@ To implement and analyze DSBSC using Python's NumPy and Matplotlib libraries.
 ```
 import numpy as np
 import matplotlib.pyplot as plt
-Am = 4.6;
-fm = 384;
-Ac = 9.2;
-fc = 3840;
-fs = 38400;
+Am = 5.4;
+fm = 467;
+Ac = 10.8;
+fc = 4670;
+fs = 46700;
 t=np.arange(0,2/fm,1/fs)
 m = np.cos(2 * np.pi * fm * t)
 c=np.cos(2*np.pi*fc*t)
