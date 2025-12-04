@@ -58,7 +58,8 @@ plt.plot(t,s)
 ## Tablular Column
 
 
-![WhatsApp Image 2025-12-03 at 12 02 14_0635edd7](https://github.com/user-attachments/assets/cbeb5ee0-79cd-4496-b9b7-c8043165022f)
+![6 ac](https://github.com/user-attachments/assets/fc717da9-1821-457a-8ab4-73b837ba2ee1)
+
 
 
 
