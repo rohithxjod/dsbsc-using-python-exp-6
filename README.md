@@ -58,7 +58,8 @@ plt.plot(t,s)
 ## Tablular Column
 
 
-![6 ac](https://github.com/user-attachments/assets/fc717da9-1821-457a-8ab4-73b837ba2ee1)
+![6 ac](https://github.com/user-attachments/assets/fcde89a8-9c0e-4804-b391-f7d46133771a)
+
 
 
 
